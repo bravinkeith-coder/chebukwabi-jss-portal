@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Chebukwabi JS Admin & Club Portal",
+  "short_name": "Chebukwabi JS",
+  "description": "Official Chebukwabi JS football club website and mobile admin portal.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0A1F14",
+  "theme_color": "#0B5D2E",
+  "categories": [
+    "sports",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/chebukwabi-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
