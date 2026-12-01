@@ -6,7 +6,7 @@ const supabase=createClient(import.meta.env.VITE_SUPABASE_URL,import.meta.env.VI
 import {Trophy,Calendar,ShoppingBag,Ticket,Users,Shield,Star,Clock,MapPin,Search,X,Menu,LogOut,Settings,Plus,Trash2,Check,ChevronDown,Heart,MessageCircle,User,BarChart3,ClipboardList,Home,BookOpen,Sparkles,Copy,Eye,EyeOff,Save,Edit3,Send,Phone,HandCoins} from 'lucide-react'
 
 const G='#0B5D2E',GD='#0A1F14',GOLD='#F2B705'
-const WHATSAPP='0717729307', CALL='0724711658', WA_LINK='https://wa.me/254717729307', CALL_LINK='tel:+254724711658'
+const WHATSAPP='0717729307', CALL='0724711658', EXTRA_CONTACT='0769 769371', EXTRA_WA_LINK='https://wa.me/254769769371', EXTRA_CALL_LINK='tel:+254769769371', WA_LINK='https://wa.me/254717729307', CALL_LINK='tel:+254724711658'
  // Shared portal data is stored centrally in Supabase so every device sees the same updates.
 async function api(action:string,args:any){
  const collection=args.collection;
@@ -39,7 +39,9 @@ function ContactButtons({small}:{small?:boolean}){
  return <div className="flex flex-wrap gap-2 items-center">
   <a href={WA_LINK} target="_blank" rel="noopener" className={`${small?'px-3 py-1.5 text-xs':'px-4 py-2 text-sm'} rounded-full font-black text-white flex items-center gap-1`} style={{background:'#25D366'}}><MessageCircle size={16}/> WhatsApp {WHATSAPP}</a>
   <a href={CALL_LINK} className={`${small?'px-3 py-1.5 text-xs':'px-4 py-2 text-sm'} rounded-full font-black text-white flex items-center gap-1`} style={{background:G}}><Phone size={16}/> Call {CALL}</a>
-  <span className="text-xs font-bold opacity-80">WhatsApp {WHATSAPP} | Call {CALL}</span>
+  <a href={EXTRA_WA_LINK} target="_blank" rel="noopener" className={`${small?'px-3 py-1.5 text-xs':'px-4 py-2 text-sm'} rounded-full font-black text-white flex items-center gap-1`} style={{background:'#25D366'}}><MessageCircle size={16}/> WhatsApp {EXTRA_CONTACT}</a>
+  <a href={EXTRA_CALL_LINK} className={`${small?'px-3 py-1.5 text-xs':'px-4 py-2 text-sm'} rounded-full font-black text-white flex items-center gap-1`} style={{background:G}}><Phone size={16}/> Call {EXTRA_CONTACT}</a>
+  <span className="text-xs font-bold opacity-80">WhatsApp {WHATSAPP} | Call {CALL} | WhatsApp & Call {EXTRA_CONTACT}</span>
  </div>
 }
 function StadiumIllustration(){
